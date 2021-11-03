@@ -3,7 +3,7 @@ Project Planning Update 3 Nov 2021
 We have met our targets for Project  Part 2 and have over 50% coverage on intended Use Cases.   
 What remains to be done for Project Part 3 are Map operations, Follow requests, grant and deny permission to follow, the photograph for a habit event to be taken with the camera within the app and manually reorder habits on my list of habits.
 
-Throughout the project, we have learnt the workflow of building an Android app from using views to linking them up to listeners and interaction objects, to layout and fragments. and Shari and Shuyang have been invaluable as dedicated UI builders who have done incredible work.
+Throughout the project, we have learnt the workflow of building an Android app from using views to linking them up to listeners and interaction objects, to layout and fragments.   
 
 We have reached a very good flow with project management, and our workflow in terms of assigning tasks/open issues on the project board, branches, pullrequests, reviews, and merge has been highly successful. Abeer keeps an eye on the overall project management, pace, and quality. We frequently communicate over Discord and get to know the project progress using Discord-GitHub Integration.   
 
