@@ -31,6 +31,6 @@ SignUp, AddHabitActivity and EditHabitActivity were completed.  We discussed eve
 All team members met with TA. We divided the tasks amongst ourselves.  
 Tanyaradzwa was responsible for Login, Signup and UML.   
 David was responsible for Habits and NavigationBar.      
-Abeer was responsible for Habit Events and testcases.    
+Abeer was responsible for AddHabit, EditHabit and testcases.     
 Akrash was responsible for Today's Habits Activity, User Profile and Wiki.   
 Shivam was responsible for Search, Notifications and Follow/Following.  
