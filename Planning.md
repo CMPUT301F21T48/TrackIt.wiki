@@ -6,10 +6,10 @@ What remains to be done for Project Part 3 are Map operations, Follow requests, 
 Throughout the project, we have learnt the workflow of building an Android app from using views to linking them up to listeners and interaction objects, to layout and fragments. David always polishing stuff related to the UI/layout to ensure great design.    
 
 We have reached a very good flow with project management, and our workflow in terms of assigning tasks/open issues on the project board, branches, pullrequests, reviews, and merge has been highly successful.   
-Abeer keeps an eye on the overall project management, project board, open issues, pace, and quality.   
-Shivam and David are very helpful with any bug fixes or speeding up parts of the projects that were slowing down.   
-Akrash kept track of the meetings, took meeting notes and made the wiki to keep track of the tasks finished, assigned and tasks remaining for the project.   
-Tanyaradzwa frequently reviewed GitHub pull requests and took care of merge conflicts.   
+* Abeer keeps an eye on the overall project management, project board, open issues, pace, and quality.   
+* Shivam and David are very helpful with any bug fixes or speeding up parts of the projects that were slowing down.   
+* Akrash kept track of the meetings, took meeting notes and made the wiki to keep track of the tasks finished, assigned and tasks remaining for the project.   
+* Tanyaradzwa frequently reviewed GitHub pull requests and took care of merge conflicts.   
 We frequently communicate over Discord and get to know the project progress using Discord-GitHub Integration and overall everyone played their part in the project.          
 
 We anticipate a smoother flow for Project part 4, resulting in a polished deliverable thanks to our strong teamwork. The Project board is an accurate indicator of our progress and team cohesion, and serves as a good tracking mechanism for who has done what.   
