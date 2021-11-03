@@ -22,13 +22,14 @@ ViewFriendsHabitHistory
 
 
 
-AddNewHabit
-Use Case 1	AddNewHabit
-Related User Story	US 01.01.01, US 01.02.01, US 01.06.01
-Participating Actors	User
-Goal	User adds a new type of Habit
-Trigger	User chooses the Add New Habit option
-Precondition	
+|AddNewHabit |
+-------------------------
+| Related User Story |	
+US 01.01.01, US 01.02.01, US 01.06.01
+Participating Actors |	User
+Goal	|User adds a new type of Habit
+Trigger	| User chooses the Add New Habit option
+Precondition |	
 1. User knows the name of the Habit, reason for the Habit, a date to start, and what days of the week it should occur
 2. User must be online
 Postcondition	On success, new Habit is stored and a success message is displayed
@@ -42,9 +43,10 @@ Basic Flow	1. The system prompts the User to enter a name for the Habit
 8. The User selects which days of the week the Habit should occur
 9. System stores habit information
 10. System displays success message
-Exceptions	If a Constraint is violated, the System displays an error message and prompts the User to correct their inputs before proceeding.
-Qualities	System is responsive and reactive.
-Constraints	2a. Habit name is required
+Exceptions	| If a Constraint is violated, the System displays an error message and prompts the User to correct their inputs before proceeding.
+Qualities	| System is responsive and reactive.
+Constraints	| 
+2a. Habit name is required
 2b. Habit name must be unique
 2c. Habit name must not be more than 20 characters
 4a. Habit reason is required
