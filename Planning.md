@@ -10,7 +10,7 @@ We have reached a very good flow with project management, and our workflow in te
 * Shivam and David are very helpful with any bug fixes or speeding up parts of the projects that were slowing down.   
 * Akrash kept track of the meetings, took meeting notes and made the wiki to keep track of the tasks finished, assigned and tasks remaining for the project.   
 * Tanyaradzwa frequently reviewed GitHub pull requests and took care of merge conflicts.   
-We frequently communicate over Discord and get to know the project progress using Discord-GitHub Integration and overall everyone played their part in the project.          
+* We frequently communicate over Discord and get to know the project progress using Discord-GitHub Integration and overall everyone played their part in the project.         
 
 We anticipate a smoother flow for Project part 4, resulting in a polished deliverable thanks to our strong teamwork. The Project board is an accurate indicator of our progress and team cohesion, and serves as a good tracking mechanism for who has done what.   
 
