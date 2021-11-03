@@ -6,7 +6,9 @@
 # Project Part 3:
   
 Addressing TA Feedback:    
-Not yet any    
+Only 1 common branch (Master Branch)
+
+Code Base of Prototype: [Click here](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
 
 Code Documentation Javadoc: click here    
 
