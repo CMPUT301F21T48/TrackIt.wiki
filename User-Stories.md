@@ -1,6 +1,6 @@
 Habits
 
-[US 01.01.01](https://github.com/CMPUT301F21T48/TrackIt/projects/1#card-70377707 As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.) 
+[US 01.01.01](https://github.com/CMPUT301F21T48/TrackIt/projects/1#card-70377707) As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start. 
 
 US 01.02.01 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 
