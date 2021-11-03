@@ -19,7 +19,8 @@ TodaysHabits (except progress bar), DeleteHabit, HabitEvents and Login were comp
 We collaborated and helped in debugging errors we faced, reviewed the tasks and project progress so far and tested the project code.          
 
 **27th Oct**   
-All team members met. SignUp, AddHabitActivity and EditHabitActivity were completed.  We discussed every member's progress and assigned deliverables for the next meeting on 14th Nov where we plan to have a collaborative work session.   
+All team members met.    
+SignUp, AddHabitActivity and EditHabitActivity were completed.  We discussed every member's progress and assigned deliverables for the next meeting on 14th Nov where we plan to have a collaborative work session.   
 
 **20th Oct**
 All team members met with TA. We divided the tasks amongst ourselves.  
