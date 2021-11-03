@@ -18,19 +18,21 @@ You should have received a copy of the GNU General Public License along with thi
 
  
 # Glossary       
-User: a User refers to a human end-user of the application, who invoke methods and interactions on the application (adapted from Wikipedia definition of End User)    
+**User**: a User refers to a human end-user of the application, who invoke methods and interactions on the application (adapted from Wikipedia definition of End User)    
 
-User Account: a User Account is the system's way of storing and interacting with Users. A User Account has progress, a unique username. It is associated with Habits and HabitEvents.       
+**User Account**: a User Account is the system's way of storing and interacting with Users. A User Account has progress, a unique username. It is associated with Habits and HabitEvents.       
 
-Sign Up: the process of creating a new User Account. Once signed up, a User can sign in to the app using their unique username, and access all of their stored data.    
+**Sign Up**: the process of creating a new User Account. Once signed up, a User can sign in to the app using their unique username, and access all of their stored data.    
 
-User Profile: the User Profile refers to the information about the UserAccount, often in the context of a view. The view displays the User's name, all his habits, number of followers, and the number of individuals following.     
+**User Profile**: the User Profile refers to the information about the UserAccount, often in the context of a view. The view displays the User's name, all his habits, number of followers, and the number of individuals following.     
 
-Follow: A User can follow another user.     
+**Follow**: A User can follow another user.    
 
-Habit: a Habit is defined as a category of planned actions which can be undertaken by the user on defined days of the week; examples include "Go to the gym on Mon Wed Fri" or "review class readings every Tue".           
+**Following**: A user has other users following them.     
 
-HabitEvent: a HabitEvent describes an event when the user has done a habit as planned.     
+**Habit**: a Habit is defined as a category of planned actions which can be undertaken by the user on defined days of the week; examples include "Go to the gym on Mon Wed Fri" or "review class readings every Tue".           
 
-Progress: a visual indicator to show how closely the user is following the plan over time    
+**HabitEvent**: a HabitEvent describes an event when the user has done a habit as planned.     
+
+**Progress**: a visual indicator to show how closely the user is following the plan over time    
 
