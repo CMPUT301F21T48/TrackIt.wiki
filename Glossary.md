@@ -1,4 +1,4 @@
-License    
+# License    
 Trackit is an Open Source software made available through the GNU General Public License Version 3 (GNU GPLv3).     
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.     
 
@@ -17,7 +17,7 @@ You should have received a copy of the GNU General Public License along with thi
 
 
  
-Glossary       
+# Glossary       
 User: a User refers to a human end-user of the application, who invoke methods and interactions on the application (adapted from Wikipedia definition of End User)    
 
 User Account: a User Account is the system's way of storing and interacting with Users. A User Account has progress, a unique username. It is associated with Habits and HabitEvents.       
