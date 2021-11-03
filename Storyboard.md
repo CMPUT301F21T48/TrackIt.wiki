@@ -1,0 +1,1 @@
+![Full Image](https://raw.githubusercontent.com/CMPUT301F21T48/TrackIt/main/doc/Storyboard.png)
