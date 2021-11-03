@@ -3,7 +3,7 @@
 
 
 ***
-**# Project Part 3:**
+# Project Part 3:
   
 Addressing TA Feedback:    
 Not yet any    
@@ -18,7 +18,7 @@ Demonstration:
 demo with TA: November 5    
 
 
-**# Project Part 2: **    
+# Project Part 2:    
 [Product Backlog](https://github.com/CMPUT301F21T48/TrackIt/projects/1)    
   
 [User Interface Mockup and StoryBoard](https://github.com/CMPUT301F21T48/TrackIt/blob/main/doc/Storyboard.png)       
