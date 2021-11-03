@@ -22,7 +22,7 @@ ViewFriendsHabitHistory
 
 
 
-|AddNewHabit |
+| AddNewHabit |
 -------------------------
 | Related User Story |	
 US 01.01.01, US 01.02.01, US 01.06.01
