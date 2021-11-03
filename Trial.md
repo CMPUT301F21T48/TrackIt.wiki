@@ -22,12 +22,12 @@ ViewFriendsHabitHistory
 
 
 
-| AddNewHabit |
+AddNewHabit
 -------------------------
-| Related User Story |	
-US 01.01.01, US 01.02.01, US 01.06.01
-Participating Actors |	User
-Goal	|User adds a new type of Habit
+Use Case 1 |------------| AddNewHabit --------------------|
+| Related User Story  |	US 01.01.01, US 01.02.01, US 01.06.01
+Participating Actors |	User    |
+Goal	| User adds a new type of Habit
 Trigger	| User chooses the Add New Habit option
 Precondition |	
 1. User knows the name of the Habit, reason for the Habit, a date to start, and what days of the week it should occur
@@ -59,6 +59,8 @@ Extends
 Related Artifacts	
 Notes	
 Open Issues	
+
+
 ViewHabit
 Use Case 2	ViewHabit
 Related User Story	US 01.03.01
