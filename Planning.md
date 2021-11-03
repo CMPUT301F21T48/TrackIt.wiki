@@ -1,5 +1,5 @@
 # Overall Breakdown:   
-**Project Planning Update 3 Nov 2021   ** 
+**Project Planning Update 3 Nov 2021**      
 We have met our targets for Project  Part 2 and have over 50% coverage on intended Use Cases.   
 What remains to be done for Project Part 3 are Map operations, Follow requests, grant and deny permission to follow, the photograph for a habit event to be taken with the camera within the app and manually reorder habits on my list of habits.
 
