@@ -18,7 +18,8 @@
 * [UML](https://github.com/CMPUT301F21T48/TrackIt/wiki/UML)
 
 <b> Test Cases: </b>
-* Unavailable
+* [Android Tests](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app/src/androidTest/java/com/example/trackit)
+* [Class Tests](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app/src/test/java/com/example/trackit)
 
 <b> Sprint Planning and Reviews: </b> 
 * [User Stories Tracked](https://github.com/CMPUT301F21T48/TrackIt/wiki/Tracking-User-Stories) 
