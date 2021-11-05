@@ -9,7 +9,8 @@ Addressing TA Feedback:
 Only 1 common branch (Master Branch)
 Updated CRC Cards to include details of HabitList and interaction with Firestore
 
-Code Base of Prototype: [Click here](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
+Code Base of Prototype: 
+* [Code Base](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
 
 Code Documentation Javadoc: click here    
 
