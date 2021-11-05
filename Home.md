@@ -6,7 +6,7 @@
 # Project Part 3:
   
 <b> Addressing TA Feedback: </b>    
-* Only 1 common branch (Master Branch) 
+* For now we will keep two different branches a main brach for documentations and a master branch with all the code base. Later we will merge master branch into main.  
 * Updated CRC Cards to include details of HabitList and interaction with Firestore
 * Wiki/Halfway point was not present
 
@@ -24,7 +24,7 @@
 * [Team Discussions and Planning](https://github.com/CMPUT301F21T48/TrackIt/wiki/Planning)
 
 <b> Demonstration: </b>
-* demo with TA: November 5    
+* demo with TA: November 17    
 
 
 # Project Part 2:    
