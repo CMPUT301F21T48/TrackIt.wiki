@@ -8,7 +8,7 @@
 <b> Addressing TA Feedback: </b>    
 * Only 1 common branch (Master Branch) 
 * Updated CRC Cards to include details of HabitList and interaction with Firestore
-* Wiki/ Halfway point was not present
+* Wiki/Halfway point was not present
 
 <b> Code Base of Prototype: </b>
 * [Code Base](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
