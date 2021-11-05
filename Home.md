@@ -13,8 +13,9 @@
 <b> Code Base of Prototype: </b>
 * [Code Base](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
 
-<b> Code Documentation Javadoc: </b> 
-* Unavailable    
+<b> Code Documentation: : </b> 
+* Javadoc (Unavailable)
+* [UML](https://github.com/CMPUT301F21T48/TrackIt/wiki/UML)
 
 <b> Test Cases: </b>
 * Unavailable
