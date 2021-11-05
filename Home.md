@@ -6,7 +6,7 @@
 # Project Part 3:
   
 <b> Addressing TA Feedback: </b>    
-* For now we will keep two different branches a main brach for documentations and a master branch with all the code base. Later we will merge master branch into main.  
+* For now we will continue to have two different branches: a main brach for documentation, and a master branch which contains the code base. In the final stages of the project, we will merge the master branch into the main branch.  
 * Updated CRC Cards to include details of HabitList and interaction with Firestore
 * Wiki/Halfway point was not present
 
