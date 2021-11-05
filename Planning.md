@@ -30,7 +30,7 @@ We anticipate a smoother flow for Project part 4, resulting in a polished delive
 * ## **20th Oct**   
   * All team members met with TA. We divided the tasks amongst ourselves.  
   * Tanyaradzwa was responsible for Login, Signup and UML.   
-  * David was responsible for Habits and NavigationBar.      
+  * David was responsible for Habits, Today's Habits Activity, and NavigationBar.      
   * Abeer was responsible for AddHabit, EditHabit and testcases.     
-  * Akrash was responsible for Today's Habits Activity, User Profile and Wiki.   
+  * Akrash was responsible for User Profile and Wiki.   
   * Shivam was responsible for Search, Notifications and Follow/Following.  
