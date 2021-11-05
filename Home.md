@@ -5,25 +5,25 @@
 ***
 # Project Part 3:
   
-Addressing TA Feedback:    
-Only 1 common branch (Master Branch)
-Updated CRC Cards to include details of HabitList and interaction with Firestore
+<b> Addressing TA Feedback: </b>    
+* Only 1 common branch (Master Branch) 
+* Updated CRC Cards to include details of HabitList and interaction with Firestore
 
-Code Base of Prototype: 
+<b> Code Base of Prototype: </b>
 * [Code Base](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
 
-Code Documentation Javadoc: click here    
+<b> Code Documentation Javadoc: </b> 
+* Unavailable    
 
-Test Cases: Click here
+<b> Test Cases: </b>
+* Unavailable
 
-Sprint Planning and Reviews: 
+<b> Sprint Planning and Reviews: </b> 
 * [User Stories Tracked](https://github.com/CMPUT301F21T48/TrackIt/wiki/Tracking-User-Stories) 
 * [Team Discussions and Planning](https://github.com/CMPUT301F21T48/TrackIt/wiki/Planning)
 
-
-Demonstration:    
-
-demo with TA: November 5    
+<b> Demonstration: </b>
+* demo with TA: November 5    
 
 
 # Project Part 2:    
