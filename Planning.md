@@ -17,7 +17,7 @@ We anticipate a smoother flow for Project part 4, resulting in a polished delive
 * ## **3rd Nov**   
   * Team members met in the lab and discussed final deliverables for project part 3. 
   * By 3rd Nov, Search and Progress Bar were completed.   
-  * During the week Shivam helped with Akrash on UserProfile to help bug fixes.      
+  * During the week, Shivam and Akarsh worked on fixing bugs present in UserProfileActivity.      
 
 * ## **30th Oct**   
   * TodaysHabits (except progress bar), DeleteHabit, HabitEvents and Login were completed.  
