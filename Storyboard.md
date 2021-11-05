@@ -1,1 +1,1 @@
-![Full Image](https://raw.githubusercontent.com/CMPUT301F21T48/TrackIt/main/doc/Storyboard.png)
+![Full Image](https://github.com/CMPUT301F21T48/TrackIt/blob/main/doc/Storyboard%20Version%202.png)
