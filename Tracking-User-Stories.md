@@ -35,14 +35,18 @@
 
 <b>As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.</b>
 * Feature has been implemented and has complete functionality
+
 ><b> US 01.07.01: </b>
 
 <b>As a doer, I want to see what habits I need to do today. </b>
 * Feature has been implemented and has complete functionality
+* Habit lists will show the user what is to be done daily
+
 ><b> US 01.08.01:</b>
 
 <b>As a doer, I want to see a list of all my habits.<b>
 * Feature has been implemented and has complete functionality
+
 > US 01.08.02: 
 
 As a doer, I want to manually reorder habits on my list of habits.
@@ -106,6 +110,7 @@ As a doer, I want to delete a habit event of mine.
 <b>As a doer, I want to ask another doer to follow all their public habits.</b>
 * Feature has been implemented and has partial functionality
 * Habits do not yet have a measure of privacy
+* User can search for other users' profiles and can choose to send them a follow request/ unfollow them
 
 ><b> US 05.02.01:</b>
 
@@ -117,7 +122,9 @@ As a doer, I want to delete a habit event of mine.
 
 <b>As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.</b>
 * Feature has been implemented and has partial functionality
+* When a user accepts another user's request to follow, the follower can then see the habits of the person they follow
 * Habits do not yet have a measure of privacy
+
 ## Geolocation and Maps
 
 > US 06.01.01:
