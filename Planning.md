@@ -1,5 +1,5 @@
 # Overall Breakdown:   
-**Project Planning Update 3 Nov 2021**      
+## **Project Planning Update 3 Nov 2021**      
 We have met our targets for Project  Part 2 and have over 50% coverage on intended Use Cases.   
 What remains to be done for Project Part 3 are Map operations, Follow requests, grant and deny permission to follow, the photograph for a habit event to be taken with the camera within the app and manually reorder habits on my list of habits.
 
@@ -14,23 +14,23 @@ We have reached a very good flow with project management, and our workflow in te
 
 We anticipate a smoother flow for Project part 4, resulting in a polished deliverable thanks to our strong teamwork. The Project board is an accurate indicator of our progress and team cohesion, and serves as a good tracking mechanism for who has done what.   
 
-**3rd Nov**   
-Team members met in the lab and discussed final deliverables for project part 3. 
-By 3rd Nov, Search and Progress Bar were completed.   
-During the week Shivam helped with Akrash on UserProfile to help bug fixes.      
+* ## **3rd Nov**   
+  * Team members met in the lab and discussed final deliverables for project part 3. 
+  * By 3rd Nov, Search and Progress Bar were completed.   
+  * During the week Shivam helped with Akrash on UserProfile to help bug fixes.      
 
-**30th Oct**   
-TodaysHabits (except progress bar), DeleteHabit, HabitEvents and Login were completed.  
-We collaborated and helped in debugging errors we faced, reviewed the tasks and project progress so far and tested the project code.          
+* ## **30th Oct**   
+  * TodaysHabits (except progress bar), DeleteHabit, HabitEvents and Login were completed.  
+  * We collaborated and helped in debugging errors we faced, reviewed the tasks and project progress so far and tested the project code.          
 
-**27th Oct**   
-All team members met.    
-SignUp, AddHabitActivity and EditHabitActivity were completed.  We discussed every member's progress and assigned deliverables for the next meeting on 14th Nov where we plan to have a collaborative work session.   
+* ## **27th Oct**   
+  * All team members met.    
+  * SignUp, AddHabitActivity and EditHabitActivity were completed.  We discussed every member's progress and assigned deliverables for the next meeting on 14th Nov where we plan to have a collaborative work session.   
 
-**20th Oct**   
-All team members met with TA. We divided the tasks amongst ourselves.  
-Tanyaradzwa was responsible for Login, Signup and UML.   
-David was responsible for Habits and NavigationBar.      
-Abeer was responsible for AddHabit, EditHabit and testcases.     
-Akrash was responsible for Today's Habits Activity, User Profile and Wiki.   
-Shivam was responsible for Search, Notifications and Follow/Following.  
+* ## **20th Oct**   
+  * All team members met with TA. We divided the tasks amongst ourselves.  
+  * Tanyaradzwa was responsible for Login, Signup and UML.   
+  * David was responsible for Habits and NavigationBar.      
+  * Abeer was responsible for AddHabit, EditHabit and testcases.     
+  * Akrash was responsible for Today's Habits Activity, User Profile and Wiki.   
+  * Shivam was responsible for Search, Notifications and Follow/Following.  
