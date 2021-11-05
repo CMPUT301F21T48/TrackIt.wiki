@@ -39,9 +39,9 @@
 
 As a doer, I want to manually reorder habits on my list of habits.
 
-><b> US 01.09.01:<b>
+><b> US 01.09.01:</b>
 
-<b>As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.<b>
+<b>As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.</b>
 
 ## Habit Events
 
@@ -89,9 +89,9 @@ As a doer, I want to delete a habit event of mine.
 
 <b>As a doer, I want to grant or deny another doer permission to follow all my public habits.</b>
 
-> US 05.03.01:
+><b> US 05.03.01:</b>
 
-As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
+<b>As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.</b>
 
 ## Geolocation and Maps
 
