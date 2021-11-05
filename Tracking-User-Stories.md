@@ -39,9 +39,9 @@
 
 As a doer, I want to manually reorder habits on my list of habits.
 
-> US 01.09.01:
+><b> US 01.09.01:<b>
 
-As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.
+<b>As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.<b>
 
 ## Habit Events
 
