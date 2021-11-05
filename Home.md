@@ -13,7 +13,9 @@ Code Base of Prototype: [Click here](https://github.com/CMPUT301F21T48/TrackIt/t
 
 Code Documentation Javadoc: click here    
 
-Test Cases: Click here    
+Test Cases: Click here
+
+Sprint Planning and Reviews:     
 
 
 Demonstration:    
