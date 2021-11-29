@@ -1,12 +1,11 @@
 * Welcome to the TrackIt wiki!   
-* The homepage will be updated as the project progresses   
-
 
 ***
 # Project Part 4:
 <b> Addressing TA Feedback: </b>    
-* For now we will continue to have two different branches: a main brach for documentation, and a master branch which contains the code base. In the final stages of the project, we will merge the master branch into the main branch.  
-* Wiki/Halfway point was not present
+* Javadocs were not present due to system errors in project part 3 but are present for part 4.
+* All the documentation and code comments were applied.
+* CRC cards and UML were update in accordance to feedback.
 
 <b> Code Base of Prototype: </b>
 * [Code Base](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
