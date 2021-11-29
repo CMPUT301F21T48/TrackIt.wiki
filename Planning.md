@@ -34,3 +34,15 @@ We anticipate a smoother flow for Project part 4, resulting in a polished delive
   * Abeer was responsible for AddHabit, EditHabit and testcases.     
   * Akrash was responsible for User Profile, and Wiki.   
   * Shivam was responsible for Search, Notifications and Follow/Following.  
+
+* ## **27th Oct** 
+  * All team members divided the work amongst ourselves.
+  * Shivam was responsible for wiki and making a system to uniquely identify each user.
+  * Akrash was responsible for 
+
+* ## **3rd Nov**
+
+* ## **10th Nov**
+  * Reading week discussions, team-members finalized the workflow and planned on not working the reading week in order to relax. 
+* ## **17th Nov**
+       
