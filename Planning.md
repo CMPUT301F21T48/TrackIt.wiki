@@ -38,11 +38,26 @@ We anticipate a smoother flow for Project part 4, resulting in a polished delive
 * ## **27th Oct** 
   * All team members divided the work amongst ourselves.
   * Shivam was responsible for wiki and making a system to uniquely identify each user.
-  * Akrash was responsible for 
+  * Akrash was responsible for camera functionality and edit habit events.
+  * David was responsible for reordering habits, a bunch of layout changes in notifications, search and creating Feed
+  * Abeer was responsible for location functionality for events, edit habit events and Tests.
+  * Tanyaradzwa was responsible for tests for events and working on ViewEventList for each habit.
+
 
 * ## **3rd Nov**
+  * Half-finished prototypes of the code were tested and test cases were designed for special cases.
+  * Limit on image size and rescaling of images was implemented by Akrash.
+  * CRC cards and UML was finished by Tanyaradzwa.
+  * David finished the implementation of feed and reordering habits.
+  * Abeer finished adding location functionality.
+  * New login and register system implemented by Shivam.
+  * Discussions on final deliverables and outlier cases.
 
 * ## **10th Nov**
   * Reading week discussions, team-members finalized the workflow and planned on not working the reading week in order to relax. 
+
 * ## **17th Nov**
+  * Final deliverables were merged and tests were finished.
+  * Wiki design was finished
+  * App was thoroughly tested by all members and final merges were made.
        
