@@ -6,7 +6,6 @@
 # Project Part 4:
 <b> Addressing TA Feedback: </b>    
 * For now we will continue to have two different branches: a main brach for documentation, and a master branch which contains the code base. In the final stages of the project, we will merge the master branch into the main branch.  
-* Updated CRC Cards to include details of HabitList and interaction with Firestore
 * Wiki/Halfway point was not present
 
 <b> Code Base of Prototype: </b>
@@ -14,7 +13,7 @@
 
 <b> Code Documentation: : </b> 
 * Javadoc (Unavailable)
-* [UML](https://raw.githubusercontent.com/CMPUT301F21T48/TrackIt/main/doc/UML%20(Part%204).png)
+* [UML](https://github.com/CMPUT301F21T48/TrackIt/blob/master/docs/UML%20(Part%204).png)
 * [CRC](https://github.com/CMPUT301F21T48/TrackIt/blob/master/docs/CRC%20Cards%20Project%20Part%204.pdf)
 
 <b> Test Cases: </b>
