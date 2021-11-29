@@ -18,7 +18,7 @@
 * [CRC](https://github.com/CMPUT301F21T48/TrackIt/blob/master/docs/CRC%20Cards%20Project%20Part%204.pdf)
 
 <b> Test Cases: </b>
-
+* [Tests](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app/src/androidTest/java/com/example/trackit)
 
 <b> Sprint Planning and Reviews: </b> 
 * [User Stories Finished](https://github.com/CMPUT301F21T48/TrackIt/wiki/Final-User-Stories) 
