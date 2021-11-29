@@ -20,11 +20,11 @@
 
 
 <b> Sprint Planning and Reviews: </b> 
-* [User Stories Tracked](https://github.com/CMPUT301F21T48/TrackIt/wiki/Tracking-User-Stories) 
+* [User Stories Finished](https://github.com/CMPUT301F21T48/TrackIt/wiki/Final-User-Stories) 
 * [Team Discussions and Planning](https://github.com/CMPUT301F21T48/TrackIt/wiki/Planning)
 
 <b> Storyboard: <b>
-* [Final Storyboard](https://github.com/CMPUT301F21T48/TrackIt/wiki/Final-User-Stories)
+* [Final Storyboard]
 
 <b> Demonstration: </b>
 * demo with TA: November 17    
