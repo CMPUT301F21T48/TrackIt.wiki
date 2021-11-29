@@ -14,7 +14,8 @@
 
 <b> Code Documentation: : </b> 
 * Javadoc (Unavailable)
-* [UML](https://github.com/CMPUT301F21T48/TrackIt/wiki/UML)
+* [UML](https://raw.githubusercontent.com/CMPUT301F21T48/TrackIt/main/doc/UML%20(Part%204).png)
+* [CRC] (https://github.com/CMPUT301F21T48/TrackIt/blob/master/docs/CRC%20Cards%20Project%20Part%204.pdf)
 
 <b> Test Cases: </b>
 
