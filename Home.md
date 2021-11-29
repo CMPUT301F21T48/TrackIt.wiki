@@ -21,7 +21,7 @@
 
 <b> Sprint Planning and Reviews: </b> 
 * [User Stories Finished](https://github.com/CMPUT301F21T48/TrackIt/wiki/Final-User-Stories) 
-* [Team Discussions and Planning](https://github.com/CMPUT301F21T48/TrackIt/wiki/Planning)
+* [Team Discussions and Planning](https://github.com/CMPUT301F21T48/TrackIt/wiki/Final-Backlog)
 
 <b> Storyboard: <b>
 * [Final Storyboard](https://github.com/CMPUT301F21T48/TrackIt/blob/main/doc/Storyboard%20Version%202.png)
