@@ -24,7 +24,7 @@
 * [Team Discussions and Planning](https://github.com/CMPUT301F21T48/TrackIt/wiki/Planning)
 
 <b> Storyboard: <b>
-* [Final Storyboard]
+* [Final Storyboard](https://github.com/CMPUT301F21T48/TrackIt/blob/main/doc/Storyboard%20Version%202.png)
 
 <b> Demonstration: </b>
 * demo with TA: November 17    
@@ -32,7 +32,7 @@
 # Project Part 3:
   
 <b> Addressing TA Feedback: </b>    
-* For now we will continue to have two different branches: a main brach for documentation, and a master branch which contains the code base. In the final stages of the project, we will merge the master branch into the main branch.  
+* For now we will continue to have two different branches: a main branch for documentation, and a master branch which contains the code base. In the final stages of the project, we will merge the master branch into the main branch.  
 * Updated CRC Cards to include details of HabitList and interaction with Firestore
 * Wiki/Halfway point was not present
 
