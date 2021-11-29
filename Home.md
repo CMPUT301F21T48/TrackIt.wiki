@@ -3,6 +3,32 @@
 
 
 ***
+# Project Part 4:
+<b> Addressing TA Feedback: </b>    
+* For now we will continue to have two different branches: a main brach for documentation, and a master branch which contains the code base. In the final stages of the project, we will merge the master branch into the main branch.  
+* Updated CRC Cards to include details of HabitList and interaction with Firestore
+* Wiki/Halfway point was not present
+
+<b> Code Base of Prototype: </b>
+* [Code Base](https://github.com/CMPUT301F21T48/TrackIt/tree/master/app)
+
+<b> Code Documentation: : </b> 
+* Javadoc (Unavailable)
+* [UML](https://github.com/CMPUT301F21T48/TrackIt/wiki/UML)
+
+<b> Test Cases: </b>
+
+
+<b> Sprint Planning and Reviews: </b> 
+* [User Stories Tracked](https://github.com/CMPUT301F21T48/TrackIt/wiki/Tracking-User-Stories) 
+* [Team Discussions and Planning](https://github.com/CMPUT301F21T48/TrackIt/wiki/Planning)
+
+<b> Storyboard: <b>
+* [Updated Storyboard](https://github.com/CMPUT301F21T48/TrackIt/blob/main/doc/Storyboard%20Version%202.png)
+
+<b> Demonstration: </b>
+* demo with TA: November 17    
+
 # Project Part 3:
   
 <b> Addressing TA Feedback: </b>    
